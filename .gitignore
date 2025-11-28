@@ -1,0 +1,68 @@
+# Anchor
+.anchor
+target
+test-ledger
+**/*.rs.bk
+
+# Dependencies
+node_modules
+.yarn
+
+# Sensitive - Keypairs and Wallets
+*-keypair.json
+*_keypair.json
+*.key
+*.pem
+id.json
+wallet.json
+deployer.json
+authority.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Local configuration
+Anchor.local.toml
+localnet.json
+
+# Build artifacts
+*.tar.bz2
+*.tar.gz
+*.zip
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
